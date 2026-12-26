@@ -1,0 +1,8 @@
+out/
+*.class
+*.jar
+*.zip
+.env
+.vscode/
+.idea/
+.github/modernize/
